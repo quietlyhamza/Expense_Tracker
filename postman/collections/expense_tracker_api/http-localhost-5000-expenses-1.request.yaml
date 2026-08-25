@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/expenses/1
+description: ""
+url: http://localhost:5000/expenses/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"amount\": 300.00,\r
+
+    \  \"category_id\": 1,\r
+
+    \  \"date\": \"2026-08-25\",\r
+
+    \  \"note\": \"Groceries + snacks\"\r
+
+    }"
+order: 326938202366870

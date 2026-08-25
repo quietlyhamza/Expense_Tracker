@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:5000/expenses
+description: ""
+url: http://localhost:5000/expenses
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"user_id\": 1,\r
+
+    \  \"category_id\": 3,\r
+
+    \  \"amount\": 850,\r
+
+    \  \"date\": \"2026-08-10\",\r
+
+    \  \"note\": \"Cab to airport\"\r
+
+    }"
+order: 2489433921436866

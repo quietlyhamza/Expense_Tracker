@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/expenses
+description: ""
+url: http://localhost:5000/expenses
+method: GET
+order: 4195388284925154

@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/reports/by-category
+description: ""
+url: http://localhost:5000/reports/by-category
+method: GET
+order: 4389742785718900

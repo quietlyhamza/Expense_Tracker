@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/reports/monthly
+description: ""
+url: http://localhost:5000/reports/monthly
+method: GET
+order: 4404770604728029

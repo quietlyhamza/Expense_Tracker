@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/expenses/1
+description: ""
+url: http://localhost:5000/expenses/1
+method: DELETE
+order: 4146535846613873
